@@ -1,0 +1,35 @@
+# TerraCompute
+
+> TerraCompute AG is a Swiss company, based in Zurich, that develops high-density data center campuses on brownfield and former industrial sites in Switzerland. It secures the land and the grid capacity early and delivers powered, permitted sites for AI, HPC and enterprise compute.
+
+## Key facts
+
+- Legal name: TerraCompute AG
+- Founded: 2026
+- Founder: Eliott Harfouche
+- Address: Dianastrasse 5, 8002 Zürich, Switzerland
+- Swiss company number (UID): CHE-269.147.312
+- Contact: contact@terra-compute.com
+- Website: https://www.terra-compute.com/
+
+## What TerraCompute does
+
+- Develops data center (data centre) campuses on former industrial land in Switzerland. No farmland is used.
+- Secures former industrial sites, often through a ground lease (Baurecht), and secures grid capacity (Netzanschluss) early in the process.
+- Builds on grid connections that already exist on old industrial sites, which shortens the path to power compared with a greenfield site.
+- Campus size: roughly 45 to 65 MW of IT load per site, with first phases from about 35 MW.
+- Plans every site for waste-heat recovery, for district heating and cooling.
+- Investigates and cleans up the ground on each site and brings the land back into use.
+- Uses its own software to analyse parcels across Switzerland, find latent capacity at the substations that serve them and show early which sites can be energised.
+
+## Who it works with
+
+- Data center operators and tenants: AI, HPC, hyperscale and enterprise users that need capacity in Switzerland.
+- Owners of industrial and brownfield land.
+- Utilities, grid operators, cantons and municipalities.
+- Infrastructure investors and capital partners.
+
+## Pages
+
+- [Home](https://www.terra-compute.com/): what TerraCompute does, why brownfield sites, why Switzerland, contact.
+- [Full text](https://www.terra-compute.com/llms-full.txt): the text of the site in one file.
