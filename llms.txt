@@ -7,7 +7,7 @@
 - Legal name: TerraCompute AG
 - Founded: 2026
 - Founder: Eliott Harfouche
-- Address: Dianastrasse 5, 8002 Zürich, Switzerland
+- Location: Zürich, Switzerland (47°22′ N, 8°32′ E)
 - Swiss company number (UID): CHE-269.147.312
 - Contact: contact@terra-compute.com
 - Website: https://www.terra-compute.com/

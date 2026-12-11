@@ -2,7 +2,7 @@
 
 Source: https://www.terra-compute.com/
 
-TerraCompute AG, Dianastrasse 5, 8002 Zürich, Switzerland. UID CHE-269.147.312. contact@terra-compute.com
+TerraCompute AG, Zürich, Switzerland (47°22′ N, 8°32′ E). UID CHE-269.147.312. contact@terra-compute.com
 
 ## We are building Switzerland's first brownfield platform for AI data centers.
 
