@@ -95,6 +95,11 @@ h1,h2,h3,p{margin:0}
 .photo .copy{position:absolute;left:var(--g);right:var(--g);bottom:clamp(40px,8vh,80px);max-width:60rem}
 .credit{position:absolute;z-index:14;bottom:clamp(40px,8vh,80px);right:var(--g);font-size:12px;line-height:1.5;color:var(--grey);text-align:right;max-width:20rem;text-shadow:0 0 10px rgba(10,10,10,.9)}
 .hero h1{font-size:var(--s7);font-weight:500;letter-spacing:-.05em;line-height:.9}
+/* official programme logos under the mission line, unaltered (Innosuisse stamp, NVIDIA Inception badge) */
+.hero .copy .backers{display:flex;flex-wrap:wrap;align-items:center;gap:16px clamp(24px,3vw,40px);margin-top:clamp(22px,3.2vh,34px)}
+.hero .copy .backers img{position:static;inset:auto;z-index:auto;display:block;height:auto;max-width:100%;object-fit:contain;filter:none;transform:none;animation:none}
+.hero .copy .backers .inno{width:132px}
+.hero .copy .backers .nv{height:52px;width:auto}
 .hero .copy p{margin-top:clamp(14px,2vh,24px);max-width:19em;font-size:clamp(22px,calc(22px + 16 * var(--f)),38px);font-weight:300;line-height:1.18;letter-spacing:-.018em;color:#ecebe6;text-wrap:balance}
 
 /* sections broken down: title (step 4), subtitle (step 1), then the details */
@@ -184,6 +189,10 @@ footer a{color:var(--paper);text-decoration:none}
   <div class="copy">
     <h1>TerraCompute</h1>
     <p>We are building Switzerland's first brownfield platform for AI data centres.</p>
+    <div class="backers" role="group" aria-label="Supported by">
+      <img class="inno" src="img/innosuisse-innovation-cheque.svg" width="132" height="93" alt="Innovation cheque supported by Innosuisse, Swiss Innovation Agency" title="SiteEngine validation study with HSLU: innovation cheque supported by Innosuisse">
+      <img class="nv" src="img/nvidia-inception-badge.svg" width="120" height="52" alt="NVIDIA Inception Program member">
+    </div>
   </div>
 </section>
 
