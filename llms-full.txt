@@ -4,38 +4,81 @@ Source: https://www.terra-compute.com/
 
 TerraCompute AG, Dianastrasse 5, 8002 Zürich, Switzerland. UID CHE-269.147.312. contact@terra-compute.com
 
-## We are building Switzerland's first brownfield platform for AI data centres.
+## We are building Switzerland's first brownfield platform for AI data centers.
 
-## We turn Switzerland's old industrial land into data centre sites
+## We turn Switzerland's old industrial land into data center sites
 
-Factory halls and foundries drew heavy power for decades. We reactivate this brownfield land and the grid connections that come with it.
+TerraCompute AG develops data center campuses on former industrial sites in Switzerland. Factory halls and foundries drew heavy power for decades, and we reactivate this brownfield land and the grid connections that come with it. Each campus is planned for roughly 20 to 35 MW of IT load, for AI, HPC and enterprise compute.
 
-## A brownfield shortens the path to a running data centre
+## A brownfield shortens the path to a running data center
 
 Old industrial sites already hold the land, the grid connection and the neighbours who can use the heat.
 
 - **38,000** polluted sites across Switzerland. We investigate and clean up the ground on every site and bring the land back into use.
-- **7 to 10** years to connect a new data centre to the grid in Europe's main hubs. Our sites build on grid connections that already exist.
-- **2.1 TWh** of power used by Swiss data centres a year, all of it released as heat. We plan every site for heat recovery from day one, for district heating and cooling.
+- **7 to 10** years to connect a new data center to the grid in Europe's main hubs. Our sites build on grid connections that already exist.
+- **2.1 TWh** of power used by Swiss data centers a year, all of it released as heat. We plan every site for heat recovery from day one, for district heating and cooling.
 
 ## Switzerland runs one of the cleanest and most reliable grids in Europe
 
-58.5% of Swiss electricity comes from hydropower, one of the lowest-carbon power systems in Europe.
+Hydropower generates about 58.5% of Swiss electricity on a ten-year average, one of the lowest-carbon power systems in Europe.
 
-## At the centre of Europe's data centre corridor
+## At the center of Europe's data center corridor
 
 Between Frankfurt, Milan and Paris, tied into the European grid by 41 cross-border lines.
 
 ## The Swiss Alps are Europe's battery
 
-Alpine reservoirs hold 8.9 TWh of power, ready for winter and for the peak hours of the European grid.
+Swiss reservoirs can store up to 8.9 TWh of energy, ready for winter and for the peak hours of the European grid.
 
 ## Our proprietary software makes grid capacity predictable
 
 It analyses every parcel in Switzerland, finds the latent capacity at the substations that serve them and shows early which sites can be energised.
 
+## Questions and answers
+
+### What does TerraCompute do?
+
+TerraCompute AG develops data center campuses on former industrial sites in Switzerland. We secure the land and the grid capacity early and deliver powered, permitted sites for AI, HPC and enterprise compute.
+
+### What is a brownfield data center?
+
+A brownfield data center is built on former industrial land instead of open land. The site already has the land, a grid connection and neighbours who can use the heat. No farmland is used.
+
+### How fast can a brownfield site be powered in Switzerland?
+
+Faster than a greenfield site, because the grid connection (Netzanschluss) already exists. In Europe's legacy data center hubs, a new connection takes 7 to 10 years on average.
+
+### How large is a TerraCompute campus?
+
+Each campus is planned for roughly 20 to 35 MW of IT load.
+
+### How does TerraCompute secure the land?
+
+Often through a ground lease (Baurecht). The owner keeps the land, grants the right to build on it for a long term and receives a ground rent.
+
+### What happens to the heat from the data center?
+
+We plan every site for heat recovery from day one. The heat can supply district heating and cooling for nearby homes and businesses.
+
+### Why build data centers in Switzerland?
+
+Switzerland has a low-carbon grid built on hydropower, sits between Frankfurt, Milan and Paris, and keeps data under Swiss law.
+
+### Who does TerraCompute work with?
+
+Data center operators and tenants, owners of industrial land, utilities and grid operators, cantons and municipalities, and infrastructure investors.
+
 ## Write to us
 
-We work with data centre operators and grid operators across Switzerland.
+We work with data center operators and grid operators across Switzerland.
 
 contact@terra-compute.com
+
+## Sources
+
+- About 38,000 polluted sites: [Federal Office for the Environment (BAFU)](https://www.bafu.admin.ch/de/stand-der-altlastenbearbeitung-in-der-schweiz)
+- 7 to 10 years to connect in legacy hubs: [Ember, Grids for data centres, 2025](https://ember-energy.org/latest-insights/grids-for-data-centres-ambitious-grid-planning-can-win-europes-ai-race/)
+- 2.1 TWh used by Swiss data centers in 2024: [Swiss Federal Office of Energy (BFE), 2026](https://www.admin.ch/de/newnsb/GV-_d7OgIlqjfQDGZqbkN)
+- 58.5% hydropower, ten-year average: [BFE hydropower statistics 2025](https://www.admin.ch/de/newnsb/fE2dUJAXwqRaZzBX999Rt)
+- 41 cross-border lines: [Swissgrid](https://swissgrid.ch/en/home/operation/market/european-market.html)
+- 8.9 TWh reservoir storage capacity: [BFE electricity balance 2025](https://pubdb.bfe.admin.ch/de/publication/download/12048)

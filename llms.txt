@@ -17,7 +17,7 @@
 - Develops data center (data centre) campuses on former industrial land in Switzerland. No farmland is used.
 - Secures former industrial sites, often through a ground lease (Baurecht), and secures grid capacity (Netzanschluss) early in the process.
 - Builds on grid connections that already exist on old industrial sites, which shortens the path to power compared with a greenfield site.
-- Campus size: roughly 45 to 65 MW of IT load per site, with first phases from about 35 MW.
+- Campus size: roughly 20 to 35 MW of IT load per site.
 - Plans every site for waste-heat recovery, for district heating and cooling.
 - Investigates and cleans up the ground on each site and brings the land back into use.
 - Uses its own software to analyse parcels across Switzerland, find latent capacity at the substations that serve them and show early which sites can be energised.
