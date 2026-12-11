@@ -34,40 +34,6 @@ Swiss reservoirs can store up to 8.9 TWh of energy, ready for winter and for the
 
 It analyses every parcel in Switzerland, finds the latent capacity at the substations that serve them and shows early which sites can be energised.
 
-## Questions and answers
-
-### What does TerraCompute do?
-
-TerraCompute AG develops data center campuses on former industrial sites in Switzerland. We secure the land and the grid capacity early and deliver powered, permitted sites for AI, HPC and enterprise compute.
-
-### What is a brownfield data center?
-
-A brownfield data center is built on former industrial land instead of open land. The site already has the land, a grid connection and neighbours who can use the heat. No farmland is used.
-
-### How fast can a brownfield site be powered in Switzerland?
-
-Faster than a greenfield site, because the grid connection (Netzanschluss) already exists. In Europe's legacy data center hubs, a new connection takes 7 to 10 years on average.
-
-### How large is a TerraCompute campus?
-
-Each campus is planned for roughly 20 to 35 MW of IT load.
-
-### How does TerraCompute secure the land?
-
-Often through a ground lease (Baurecht). The owner keeps the land, grants the right to build on it for a long term and receives a ground rent.
-
-### What happens to the heat from the data center?
-
-We plan every site for heat recovery from day one. The heat can supply district heating and cooling for nearby homes and businesses.
-
-### Why build data centers in Switzerland?
-
-Switzerland has a low-carbon grid built on hydropower, sits between Frankfurt, Milan and Paris, and keeps data under Swiss law.
-
-### Who does TerraCompute work with?
-
-Data center operators and tenants, owners of industrial land, utilities and grid operators, cantons and municipalities, and infrastructure investors.
-
 ## Write to us
 
 We work with data center operators and grid operators across Switzerland.
